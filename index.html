@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agro Forte | Futuro Sustentável</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header / Navigation -->
+    <header class="header">
+        <nav class="nav-container">
+            <div class="logo">
+                <i class="fas fa-leaf"></i>
+                <span>Agro<span class="logo-highlight">Forte</span></span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link active">Início</a></li>
+                <li><a href="#about" class="nav-link">Sobre</a></li>
+                <li><a href="#solutions" class="nav-link">Soluções</a></li>
+                <li><a href="#impact" class="nav-link">Impacto</a></li>
+                <li><a href="#contact" class="nav-link">Contato</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title animate-text">
+                <span class="highlight">Agro Forte</span>
+                <br>Futuro Sustentável
+            </h1>
+            <p class="hero-subtitle">Produzindo mais com menos impacto. Inovação, tecnologia e responsabilidade ambiental para alimentar o mundo de forma sustentável.</p>
+            <div class="hero-buttons">
+                <button class="btn btn-primary" onclick="scrollToSection('solutions')">
+                    <i class="fas fa-seedling"></i> Conheça Nossas Soluções
+                </button>
+                <button class="btn btn-secondary" onclick="scrollToSection('contact')">
+                    <i class="fas fa-handshake"></i> Fale Conosco
+                </button>
+            </div>
+        </div>
+        <div class="hero-stats">
+            <div class="stat-item">
+                <div class="stat-number" data-target="85">0</div>
+                <div class="stat-label">Redução de água</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number" data-target="40">0</div>
+                <div class="stat-label">Menos emissões</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number" data-target="1000">0</div>
+                <div class="stat-label">Hectares preservados</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Sobre Nós</span>
+                <h2>Agricultura Forte e Sustentável</h2>
+                <p>Unimos tecnologia, conhecimento e respeito à natureza para criar um futuro onde a produção agrícola e a preservação ambiental caminham juntas.</p>
+            </div>
+            <div class="about-grid">
+                <div class="about-card">
+                    <i class="fas fa-tractor"></i>
+                    <h3>Inovação no Campo</h3>
+                    <p>Tecnologias de ponta para otimizar recursos e aumentar a produtividade com menor impacto ambiental.</p>
+                </div>
+                <div class="about-card">
+                    <i class="fas fa-hand-holding-heart"></i>
+                    <h3>Responsabilidade Social</h3>
+                    <p>Compromisso com comunidades rurais, geração de emprego e desenvolvimento sustentável local.</p>
+                </div>
+                <div class="about-card">
+                    <i class="fas fa-globe-americas"></i>
+                    <h3>Preservação Ambiental</h3>
+                    <p>Práticas que protegem o solo, a água e a biodiversidade para as futuras gerações.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Solutions Section -->
+    <section id="solutions" class="solutions">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Soluções</span>
+                <h2>Tecnologias Sustentáveis</h2>
+                <p>Conheça nossas soluções inovadoras para uma agricultura mais eficiente e sustentável</p>
+            </div>
+            <div class="solutions-grid">
+                <div class="solution-item">
+                    <div class="solution-icon">
+                        <i class="fas fa-water"></i>
+                    </div>
+                    <h3>Irrigação Inteligente</h3>
+                    <p>Sistemas automatizados que reduzem o consumo de água em até 85% usando sensores e IA.</p>
+                    <button class="solution-btn" onclick="showSolutionDetail('Irrigação Inteligente')">Saiba mais <i class="fas fa-arrow-right"></i></button>
+                </div>
+                <div class="solution-item">
+                    <div class="solution-icon">
+                        <i class="fas fa-solar-panel"></i>
+                    </div>
+                    <h3>Energia Limpa</h3>
+                    <p>Implantação de energia solar e biogás para operações agrícolas sustentáveis.</p>
+                    <button class="solution-btn" onclick="showSolutionDetail('Energia Limpa')">Saiba mais <i class="fas fa-arrow-right"></i></button>
+                </div>
+                <div class="solution-item">
+                    <div class="solution-icon">
+                        <i class="fas fa-microchip"></i>
+                    </div>
+                    <h3>Agricultura de Precisão</h3>
+                    <p>Drones e sensores para monitoramento em tempo real e gestão eficiente de recursos.</p>
+                    <button class="solution-btn" onclick="showSolutionDetail('Agricultura de Precisão')">Saiba mais <i class="fas fa-arrow-right"></i></button>
+                </div>
+                <div class="solution-item">
+                    <div class="solution-icon">
+                        <i class="fas fa-recycle"></i>
+                    </div>
+                    <h3>Economia Circular</h3>
+                    <p>Aproveitamento de resíduos e compostagem para fertilizantes naturais.</p>
+                    <button class="solution-btn" onclick="showSolutionDetail('Economia Circular')">Saiba mais <i class="fas fa-arrow-right"></i></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Impact Section -->
+    <section id="impact" class="impact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Impacto Real</span>
+                <h2>Resultados que Transformam</h2>
+                <p>Números que comprovam nosso compromisso com um futuro sustentável</p>
+            </div>
+            <div class="impact-grid">
+                <div class="impact-card">
+                    <div class="impact-icon">
+                        <i class="fas fa-tree"></i>
+                    </div>
+                    <div class="impact-number" data-target="150000">0</div>
+                    <h4>Árvores Plantadas</h4>
+                </div>
+                <div class="impact-card">
+                    <div class="impact-icon">
+                        <i class="fas fa-tint"></i>
+                    </div>
+                    <div class="impact-number" data-target="2500000">0</div>
+                    <h4>Litros de Água Economizados</h4>
+                </div>
+                <div class="impact-card">
+                    <div class="impact-icon">
+                        <i class="fas fa-smog"></i>
+                    </div>
+                    <div class="impact-number" data-target="50000">0</div>
+                    <h4>Toneladas de CO² Evitadas</h4>
+                </div>
+                <div class="impact-card">
+                    <div class="impact-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <div class="impact-number" data-target="1200">0</div>
+                    <h4>Famílias Beneficiadas</h4>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="newsletter">
+        <div class="newsletter-container">
+            <div class="newsletter-content">
+                <i class="fas fa-envelope-open-text"></i>
+                <h3>Receba Novidades</h3>
+                <p>Inscreva-se para receber conteúdos exclusivos sobre agricultura sustentável</p>
+                <form id="newsletterForm" class="newsletter-form">
+                    <input type="email" id="newsletterEmail" placeholder="Seu melhor e-mail" required>
+                    <button type="submit">Inscrever <i class="fas fa-paper-plane"></i></button>
+                </form>
+                <div id="newsletterMessage" class="newsletter-message"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Contato</span>
+                <h2>Vamos Construir um Futuro Sustentável Juntos</h2>
+                <p>Entre em contato conosco para parcerias, dúvidas ou sugestões</p>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Localização</h4>
+                            <p>Agro Parque Tecnológico, Rodovia SP-123, Km 45<br>Campinas - SP, 13000-000</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4>Telefone</h4>
+                            <p>(19) 3456-7890</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>E-mail</h4>
+                            <p>contato@agroforte.com.br</p>
+                        </div>
+                    </div>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <form id="contactForm" class="contact-form">
+                    <input type="text" id="contactName" placeholder="Seu nome" required>
+                    <input type="email" id="contactEmail" placeholder="Seu e-mail" required>
+                    <input type="tel" id="contactPhone" placeholder="Telefone">
+                    <textarea id="contactMessage" rows="5" placeholder="Sua mensagem" required></textarea>
+                    <button type="submit" class="btn-submit">Enviar Mensagem <i class="fas fa-paper-plane"></i></button>
+                    <div id="contactFormMessage" class="form-message"></div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <i class="fas fa-leaf"></i>
+                    <span>Agro<span class="logo-highlight">Forte</span></span>
+                    <p>Agricultura forte, futuro sustentável</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Links Rápidos</h4>
+                    <ul>
+                        <li><a href="#home">Início</a></li>
+                        <li><a href="#about">Sobre</a></li>
+                        <li><a href="#solutions">Soluções</a></li>
+                        <li><a href="#impact">Impacto</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Políticas</h4>
+                    <ul>
+                        <li><a href="#">Política de Privacidade</a></li>
+                        <li><a href="#">Termos de Uso</a></li>
+                        <li><a href="#">LGPD</a></li>
+                    </ul>
+                </div>
+                <div class="footer-newsletter">
+                    <h4>Newsletter</h4>
+                    <p>Receba novidades sustentáveis</p>
+                    <div class="footer-input">
+                        <input type="email" id="footerEmail" placeholder="Seu e-mail">
+                        <button onclick="submitFooterNewsletter()"><i class="fas fa-arrow-right"></i></button>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 AgroForte - Todos os direitos reservados</p>
+                <p>🌱 Cultivando um futuro sustentável</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modal para detalhes das soluções -->
+    <div id="solutionModal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h3 id="modalTitle"></h3>
+            <p id="modalText"></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
